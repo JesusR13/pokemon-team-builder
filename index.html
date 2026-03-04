@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pokemon Team Builder</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Pokemon Team Builder</h1>
+
+    <div class="row">
+      <label for="query">Name or ID</label>
+      <input id="query" type="text" placeholder="e.g., 143 or snorlax" />
+      <button id="findBtn" type="button">Find</button>
+    </div>
+
+    <p id="status" class="status"></p>
+
+    <section id="viewer" class="viewer hidden">
+      <img id="sprite" alt="Pokemon sprite" class="sprite" />
+
+      <div class="audioBox">
+        <audio id="cry" controls preload="none"></audio>
+        <p id="audioNote" class="note"></p>
+      </div>
+
+      <div class="movesGrid">
+        <div class="movePick">
+          <label for="m1">Move 1</label>
+          <select id="m1"></select>
+        </div>
+        <div class="movePick">
+          <label for="m2">Move 2</label>
+          <select id="m2"></select>
+        </div>
+        <div class="movePick">
+          <label for="m3">Move 3</label>
+          <select id="m3"></select>
+        </div>
+        <div class="movePick">
+          <label for="m4">Move 4</label>
+          <select id="m4"></select>
+        </div>
+      </div>
+
+      <button id="addBtn" type="button" class="primary">Add to Team</button>
+    </section>
+
+    <section class="team">
+      <h2>Your Team</h2>
+      <div id="teamList" class="teamList"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
